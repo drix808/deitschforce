@@ -1,0 +1,11 @@
+DEITSCHFORCE v0.96 – Web App
+
+GitHub Pages: kostenlose öffentliche Testseite
+1. ZIP entpacken. GitHub-Repository deitschforce erstellen (Public).
+2. Alle Dateien aus dem entpackten Ordner in die Wurzel des Repositorys hochladen (index.html muss direkt dort liegen).
+3. Settings > Pages > Deploy from a branch > main > / (root) > Save.
+4. Die angezeigte HTTPS-Adresse in Safari öffnen.
+5. Teilen > Zum Home-Bildschirm > Als Web-App öffnen (wenn verfügbar) > Hinzufügen.
+6. Die App vom Homescreen starten, online öffnen und auf OFFLINE BEREIT warten. Danach Flugmodus testen.
+
+Wichtig: Ein öffentliches Repository und die Seite sind öffentlich zugänglich. Nur veröffentlichen, wenn ihr die Rechte an allen enthaltenen Medien geklärt habt. Offline-Daten können vom Betriebssystem gelöscht werden. Beim Update sw.js VERSION erhöhen und die Dateien ersetzen; die nächste Öffnung nach dem Service-Worker-Update verwendet die neue Version. Der Browser kann Ton bis zur ersten Interaktion blockieren. Querformat ggf. manuell wählen.
